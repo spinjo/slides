@@ -1,7 +1,9 @@
 # Selected presentations
 
-| Date | Event | Location | Type | Title |
+| Date | Event | Location | Type | Slides |
 | :---: | :--- | :---: | :---: | :--- |
+| Aug 2026 | [EuCAIFCon 2026](https://indico.physi.uni-heidelberg.de/event/1277/) | Heidelberg, Germany | Talk | [Neural Boltzmann Equations](2026/eucaif_nbe_2026.pdf) | 
+| Aug 2026 | [EuCAIFCon 2026](https://indico.physi.uni-heidelberg.de/event/1277/) | Heidelberg, Germany | Talk | [Equivariant transformers](2026/eucaif_taggers_2026.pdf) |
 | Apr 2026 | [Corfu2026 Workshop on Future Accelerators](https://indico.cern.ch/event/1657382/) | Corfu, Greece | Talk | [Lorentz-equivariant networks](2026/corfu_equivariance_2026.pdf) |
 | Feb 2026 | IPPP Internal Seminar | Durham, United Kingdom| Talk | [Physics-informed ML](2026/ippp_physics_2026.pdf) |
 | Feb 2026 | CP3 Seminar | Louvain-la-Neuve, Belgium | Talk | [Lorentz-equivariant Transformers](2026/cp3_equivariance_2026.pdf) |
