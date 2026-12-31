@@ -2,6 +2,9 @@
 
 | Date | Event | Location | Type | Slides |
 | :---: | :--- | :---: | :---: | :--- |
+| Dec 2026 | [Glühwein Workshop](https://indico.cern.ch/event/1717867) | CERN, Switzerland | Talk | [Equivariant transformers](2026/gluehwein_equivariance_2026.pdf) | 
+| Oct 2026 | IPPP Internal Seminar | Durham, United Kingdom | Talk | [Neural Boltzmann Equations](2026/ippp_nbe_2026.pdf) | 
+| Sep 2026 | [ML4Jets 2026](https://indico.global/event/15240/) | Vienna, Austria | Talk | [Equivariant transformers](2026/ml4jets_equivariance_2026.pdf) | 
 | Aug 2026 | [EuCAIFCon 2026](https://indico.physi.uni-heidelberg.de/event/1277/) | Heidelberg, Germany | Talk | [Neural Boltzmann Equations](2026/eucaif_nbe_2026.pdf) | 
 | Aug 2026 | [EuCAIFCon 2026](https://indico.physi.uni-heidelberg.de/event/1277/) | Heidelberg, Germany | Talk | [Equivariant transformers](2026/eucaif_taggers_2026.pdf) |
 | Apr 2026 | [Corfu2026 Workshop on Future Accelerators](https://indico.cern.ch/event/1657382/) | Corfu, Greece | Talk | [Lorentz-equivariant networks](2026/corfu_equivariance_2026.pdf) |
